@@ -1,21 +1,9 @@
-# VIXOMIXO3D AI Cartoon Studio — Starter
+# VIXOMIXO3D Cartoon Story Studio — Version 2
 
-This is a responsive, static starter website for a public AI cartoon-video studio.
+A static GitHub Pages demo that turns a prompt into a seven-part story/scene plan, previews narration using the browser's SpeechSynthesis voices, and downloads a text project brief.
 
-## Run locally
-Open `index.html` in a browser.
-
-## Publish free (static frontend)
-You can deploy the folder to a static host such as GitHub Pages or Cloudflare Pages.
+## Deploy
+Upload `index.html` to the repository root and select the `main` branch with `/(root)` in GitHub Pages.
 
 ## Important limitation
-This starter is a frontend prototype. It collects a prompt and downloads a project brief. It does NOT generate or render video/audio yet.
-
-To add real generation, build a server-side backend that:
-1. validates prompts and applies rate limits,
-2. calls a video-generation provider,
-3. generates narration and music using licensed services/assets,
-4. stores outputs and returns a job status,
-5. protects API keys on the server (never put secret keys in browser JavaScript).
-
-A genuinely unlimited, fully automated video generator is not realistically available at zero cost; providers usually have quotas or paid usage.
+This static site does not generate AI 3D video or downloadable voice/music files. Real AI video generation requires a secure backend and a video-generation provider. Do not put private API keys in public client-side HTML.

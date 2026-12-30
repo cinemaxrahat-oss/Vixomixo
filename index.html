@@ -1,53 +1,80 @@
 <!doctype html>
 <html lang="hi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#10152d">
-<title>ZED KING AI Cartoon Studio</title>
+<title>VIXOMIXO3D — Cartoon Story Studio</title>
 <style>
-:root{--bg:#0b1022;--panel:#151d39;--panel2:#202b50;--text:#f5f7ff;--muted:#aeb9dc;--pink:#ff6bb5;--blue:#6c8cff;--cyan:#5de1e6}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#293568 0,transparent 30%),var(--bg);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--text)}
-.wrap{max-width:1050px;margin:auto;padding:22px 16px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.5px}.logo{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,var(--pink),var(--blue));display:grid;place-items:center;font-size:23px;box-shadow:0 8px 28px #6c8cff55}.pill{border:1px solid #4d5b8c;border-radius:99px;padding:7px 11px;color:#cbd5ff;font-size:12px}
-.hero{text-align:center;padding:22px 0 26px}.hero h1{font-size:clamp(30px,6vw,54px);line-height:1.08;margin:8px 0 12px}.grad{background:linear-gradient(90deg,#ff8bc7,#8fa8ff,#6de6e7);color:transparent;background-clip:text}.hero p{color:var(--muted);max-width:650px;margin:0 auto;line-height:1.6}
-.layout{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.panel{background:linear-gradient(160deg,#1a2447,#121a34);border:1px solid #35436e;border-radius:22px;padding:20px;box-shadow:0 18px 50px #0003}.panel h2{font-size:19px;margin:0 0 17px}.field{margin:14px 0}.field label{display:block;font-weight:700;font-size:13px;margin-bottom:8px;color:#dbe3ff}textarea,select,input{width:100%;background:#0d1530;border:1px solid #3b4a7a;border-radius:12px;padding:13px;color:white;font:inherit;outline:none}textarea{min-height:130px;resize:vertical}textarea:focus,select:focus{border-color:var(--cyan)}.hint{font-size:12px;color:var(--muted);margin-top:7px;line-height:1.5}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{width:100%;border:0;border-radius:13px;padding:15px 18px;background:linear-gradient(90deg,#ff65ad,#777dff);color:white;font-size:15px;font-weight:900;cursor:pointer;margin-top:8px}.btn:active{transform:scale(.99)}.examples{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#25335e;border:1px solid #46588c;color:#e7ebff;padding:8px 10px;border-radius:99px;font-size:12px;cursor:pointer}.preview{min-height:280px;border-radius:17px;background:linear-gradient(145deg,#263a76,#4a367b 60%,#a34e91);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;position:relative;overflow:hidden}.preview:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:#ffffff18;top:-70px;right:-45px}.preview .emoji{font-size:72px;filter:drop-shadow(0 8px 10px #0004)}.preview h3{margin:10px 0 5px}.preview p{font-size:13px;color:#e2e7ff;line-height:1.5}.status{display:none;margin-top:14px;padding:12px;border:1px solid #a77b3e;background:#3b2b19;border-radius:12px;color:#ffe2b3;font-size:13px;line-height:1.5}.features{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}.feature{background:#101a36;border:1px solid #2d3b68;border-radius:13px;padding:12px;font-size:13px}.feature b{display:block;margin-bottom:4px}.feature span{color:var(--muted);font-size:12px}.foot{text-align:center;color:#8895bd;font-size:12px;margin-top:25px;line-height:1.6}
-@media(max-width:760px){.layout{grid-template-columns:1fr}.top{align-items:flex-start}.two{grid-template-columns:1fr}.panel{padding:16px}.preview{min-height:230px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header class="top"><div class="brand"><div class="logo">🎬</div><div>VIXOMIXO3D<br><span style="font-size:11px;color:#aeb9dc;font-weight:600">AI CARTOON STUDIO</span></div></div><div class="pill">PUBLIC BETA • STARTER</div></header>
-<section class="hero"><div class="pill">✨ PROMPT TO CARTOON WORKFLOW</div><h1>Apni kahani ko banao<br><span class="grad">3D Cartoon Video</span></h1><p>Kids learning aur animated stories ke liye ek simple creator studio. Prompt likho, video settings chuno aur apna project taiyar karo.</p></section>
+:root{--bg:#0b1022;--panel:#151d39;--line:#35436e;--muted:#aeb9dc;--pink:#ff6bb5;--blue:#777dff;--cyan:#5de1e6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#293568 0,transparent 30%),var(--bg);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f5f7ff}
+.wrap{max-width:1100px;margin:auto;padding:20px 15px 55px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:900}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--pink),var(--blue));display:grid;place-items:center;font-size:23px}.pill{border:1px solid #4d5b8c;border-radius:99px;padding:7px 11px;color:#cbd5ff;font-size:11px}
+.hero{text-align:center;padding:26px 0}.hero h1{font-size:clamp(30px,6vw,54px);line-height:1.1;margin:12px 0}.grad{background:linear-gradient(90deg,#ff8bc7,#8fa8ff,#6de6e7);color:transparent;background-clip:text}.hero p{color:var(--muted);max-width:690px;margin:auto;line-height:1.6}
+.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}.panel{background:linear-gradient(160deg,#1a2447,#121a34);border:1px solid var(--line);border-radius:20px;padding:18px;min-width:0}.panel h2{font-size:19px;margin:0 0 15px}.field{margin:13px 0}.field label{display:block;font-size:13px;font-weight:750;margin-bottom:7px;color:#dbe3ff}textarea,select{width:100%;background:#0d1530;border:1px solid #3b4a7a;border-radius:12px;padding:12px;color:white;font:inherit}textarea{min-height:145px;resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hint{font-size:12px;color:var(--muted);line-height:1.5;margin-top:7px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chip,.small{background:#25335e;border:1px solid #46588c;color:#e7ebff;padding:8px 10px;border-radius:99px;font-size:12px;cursor:pointer}.btn{border:0;border-radius:12px;padding:13px 16px;background:linear-gradient(90deg,#ff65ad,#777dff);color:white;font-weight:850;cursor:pointer}.btn.secondary{background:#25335e;border:1px solid #53669d}.btn:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.notice{margin-top:13px;padding:12px;border-radius:12px;background:#392c1c;border:1px solid #a77b3e;color:#ffe2b3;font-size:12px;line-height:1.55}.good{background:#15352e;border-color:#347d68;color:#c7ffea}.preview{min-height:190px;border-radius:16px;background:linear-gradient(145deg,#263a76,#4a367b 60%,#a34e91);display:grid;place-items:center;text-align:center;padding:18px;overflow:hidden}.emoji{font-size:65px;animation:bob 2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px) rotate(3deg)}}.scene-list{display:grid;gap:9px;margin-top:13px}.scene{background:#101a36;border:1px solid #2d3b68;border-radius:12px;padding:11px}.scene b{font-size:13px}.scene p{font-size:12px;color:#c4cdef;line-height:1.5;margin:6px 0 0}.scene small{color:#91a1d0}.status{display:none;margin-top:12px;padding:11px;border-radius:11px;background:#15352e;border:1px solid #347d68;color:#c7ffea;font-size:12px}.foot{text-align:center;color:#8895bd;font-size:12px;margin-top:24px;line-height:1.6}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.two{grid-template-columns:1fr}.top{align-items:flex-start}.panel{padding:15px}}
+</style></head>
+<body><div class="wrap">
+<header class="top"><div class="brand"><div class="logo">🎬</div><div>VIXOMIXO3D<br><span style="font-size:11px;color:#aeb9dc">CARTOON STORY STUDIO</span></div></div><div class="pill">VERSION 2 • PUBLIC DEMO</div></header>
+<section class="hero"><div class="pill">✨ PROMPT → STORY → SCENES → VOICE PREVIEW</div><h1>Apni kahani ko banao<br><span class="grad">Cartoon Project</span></h1><p>Ek prompt se Hindi story script aur scene-by-scene plan banao. Browser mein voice preview suno aur project download karo.</p></section>
 <main class="layout">
-<section class="panel">
-<h2>🪄 Create your cartoon</h2>
-<div class="field"><label for="kind">Video category</label><select id="kind"><option>Kids Learning</option><option>3D Cartoon Story</option><option>Nursery Rhyme</option></select></div>
-<div class="field"><label for="prompt">Your video prompt</label><textarea id="prompt" placeholder="Example: Ek cute 3D cartoon bachcha playground mein 1 se 10 tak numbers seekhta hai. Har number ke saath colourful objects dikhayein. Hindi narration, cheerful music aur clear subtitles hon."></textarea><div class="hint">Tip: Character, location, action, language aur mood likhne se output brief behtar hota hai.</div></div>
-<div class="examples"><button class="chip" data-p="Ek pyara 3D cartoon bachcha playground mein 1 se 10 tak numbers seekhta hai. Hindi voice aur cheerful music.">🔢 Learn 1–10</button><button class="chip" data-p="Ek chhota haathi apne doston ke saath jungle mein rang pehchanna seekhta hai. 3D cartoon story, Hindi narration.">🐘 Colours & animals</button><button class="chip" data-p="Ek curious bachchi apne dost khargosh ke saath ek magical garden explore karti hai. 3D cartoon adventure, Hindi dialogues.">🌈 Magic garden</button></div>
-<div class="two"><div class="field"><label for="ratio">Aspect ratio</label><select id="ratio"><option value="16:9">16:9 — YouTube long</option><option value="9:16">9:16 — Shorts</option></select></div><div class="field"><label for="duration">Target duration</label><select id="duration"><option>1 minute</option><option>3 minutes</option><option>5 minutes</option><option>10 minutes</option><option>20 minutes</option></select></div></div>
+<section class="panel"><h2>🪄 Create your cartoon project</h2>
+<div class="field"><label for="kind">Video category</label><select id="kind"><option>3D Cartoon Story</option><option>Kids Learning</option><option>Nursery Rhyme</option><option>Funny Animal Story</option></select></div>
+<div class="field"><label for="prompt">Your video prompt</label><textarea id="prompt" placeholder="Example: Ek chhota bachcha aur bolne wala khargosh jadui jungle mein khoe hue baby bird ko ghar pahunchate hain. Hindi dialogues, funny moments aur happy ending."></textarea><div class="hint">Character, jagah, problem aur ending likho. Apne original characters use karo.</div></div>
+<div class="chips"><button class="chip" data-p="Ek cute bachcha aur uska rabbit dost jadui jungle mein khoe hue baby bird ko ghar pahunchate hain. Funny Hindi dialogues aur happy ending.">🐰 Magic forest</button><button class="chip" data-p="Ek chhota haathi apne doston ke saath rang aur shapes seekhta hai. Har scene mein colourful objects aur Hindi narration.">🐘 Learn colours</button><button class="chip" data-p="Do funny animal friends ek chhote gaon mein milkar baarish ka paani bachane ka creative tareeka dhoondte hain.">🌧️ Animal friends</button></div>
+<div class="two"><div class="field"><label for="ratio">Format</label><select id="ratio"><option>16:9 — YouTube long</option><option>9:16 — Shorts</option></select></div><div class="field"><label for="duration">Target duration</label><select id="duration"><option>1 minute</option><option>3 minutes</option><option>5 minutes</option><option>10 minutes</option><option>20 minutes</option></select></div></div>
 <div class="two"><div class="field"><label for="voice">Voice language</label><select id="voice"><option>Hindi</option><option>English</option><option>Hinglish</option></select></div><div class="field"><label for="style">Visual style</label><select id="style"><option>Bright 3D kids cartoon</option><option>Soft storybook 3D</option><option>Colourful educational animation</option></select></div></div>
-<button class="btn" id="generate">✨ Prepare my video project</button>
-<div class="status" id="status"></div>
+<div class="actions"><button class="btn" id="make">✨ Generate story & scenes</button><button class="btn secondary" id="clear">Clear</button></div>
+<div id="status" class="status"></div>
+<div class="notice"><b>Important:</b> Yeh public demo abhi AI 3D video render nahi karta. Hindi voice preview browser ke available voices se chalega. Real AI video banane ke liye secure backend aur video-generation service/API connect karni hogi; public website mein secret API key rakhna safe nahi hai.</div>
 </section>
-<aside class="panel">
-<h2>🎨 Studio preview</h2><div class="preview"><div><div class="emoji">🧸🌈</div><h3>Your cartoon world</h3><p>Prompt se scenes, narration, music aur animation ka plan taiyar hoga.</p></div></div>
-<div class="features"><div class="feature">🎭 <b>Character consistency</b><span>Same character across scenes</span></div><div class="feature">🎙️ <b>AI voice</b><span>Hindi narration workflow</span></div><div class="feature">🎵 <b>Music & SFX</b><span>Audio plan for each scene</span></div><div class="feature">💬 <b>Subtitles</b><span>Caption-ready script</span></div></div>
-<div class="hint" style="margin-top:14px">Real video rendering, voice synthesis aur music generation connect karne ke liye secure AI service/backend ki zaroorat hogi. Is starter page mein abhi koi paid API ya fake video generation nahi hai.</div>
-</aside>
-</main>
-<div class="foot">VIXOMIXO3D AI CARTOON STUDIO • Starter website<br>Use original characters, stories and music. Review content before publishing.</div>
+<aside class="panel"><h2>🎨 Project preview</h2><div class="preview"><div><div class="emoji">🧸🌈</div><b id="previewTitle">Your cartoon world</b><p id="previewText" class="hint">Prompt likhkar Generate story & scenes dabao.</p></div></div>
+<div class="actions"><button class="btn secondary" id="speak" disabled>🔊 Play Hindi voice</button><button class="btn secondary" id="stop" disabled>⏹ Stop voice</button><button class="btn secondary" id="download" disabled>⬇ Download script</button></div>
+<div id="scenes" class="scene-list"></div>
+</aside></main>
+<div class="foot">VIXOMIXO3D • Version 2 public demo<br>Voice availability depends on the browser/device. No video or audio file is uploaded.</div>
 </div>
 <script>
-const promptBox=document.getElementById('prompt');
-document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{promptBox.value=b.dataset.p;promptBox.focus()}));
-document.getElementById('generate').addEventListener('click',()=>{
- const p=promptBox.value.trim(), status=document.getElementById('status');
- if(!p){status.style.display='block';status.textContent='Pehle apna video prompt likho ya upar se koi example chuno.';return;}
- const data={category:document.getElementById('kind').value,prompt:p,ratio:document.getElementById('ratio').value,duration:document.getElementById('duration').value,voice:document.getElementById('voice').value,style:document.getElementById('style').value};
- const text=`PROJECT BRIEF\nCategory: ${data.category}\nDuration: ${data.duration}\nAspect ratio: ${data.ratio}\nVoice: ${data.voice}\nVisual style: ${data.style}\n\nPROMPT:\n${data.prompt}\n\nNEXT: Connect a video-generation backend to turn this brief into rendered scenes and audio.`;
- const blob=new Blob([text],{type:'text/plain'}), url=URL.createObjectURL(blob), a=document.createElement('a');
- a.href=url;a.download='vixomixo3d-video-project.txt';a.click();URL.revokeObjectURL(url);
- status.style.display='block';status.textContent='Project brief download ho gaya. Note: yeh starter version abhi actual video render nahi karta; real AI video, voice aur music ke liye backend/API connect karna hoga.';
-});
-</script>
-</body></html>
+const $=id=>document.getElementById(id);let storyText='',sceneData=[];
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{$('prompt').value=b.dataset.p}));
+function makeScenes(p,dur){
+ const topic=p.replace(/\s+/g,' ').trim();
+ const beats=[
+ ['शुरुआत','कहानी की दुनिया और मुख्य किरदारों से परिचय।'],
+ ['नई मुलाकात','मुख्य किरदार को एक नया दोस्त या रहस्यमयी चीज मिलती है।'],
+ ['समस्या','दोस्तों के सामने एक छोटी लेकिन दिलचस्प परेशानी आती है।'],
+ ['कोशिश','वे मिलकर समझदारी और teamwork से हल खोजते हैं।'],
+ ['मजेदार मोड़','एक funny घटना कहानी में नया मोड़ लाती है।'],
+ ['समाधान','किरदार मिलकर समस्या सुलझाते हैं और सब खुश होते हैं।'],
+ ['सीख और अंत','कहानी एक प्यारी सीख और यादगार ending के साथ खत्म होती है।']
+ ];
+ const lines=[
+ `आज की कहानी है: ${topic}.`,
+ 'सब कुछ एक खूबसूरत और रंगीन दुनिया में शुरू होता है। हमारे किरदार एक-दूसरे से मिलते हैं और दोस्ती करते हैं।',
+ 'तभी उन्हें पता चलता है कि कुछ ठीक नहीं है। अब उन्हें मिलकर इसका हल निकालना होगा।',
+ 'वे हिम्मत नहीं हारते। हर कोई अपनी खासियत से मदद करता है और एक नया रास्ता खोजता है।',
+ 'अचानक एक मजेदार घटना होती है। सब हँस पड़ते हैं, लेकिन वे अपना लक्ष्य नहीं भूलते।',
+ 'आखिरकार, उनकी मेहनत और दोस्ती रंग लाती है। समस्या हल हो जाती है और सब खुशी मनाते हैं।',
+ 'इस कहानी से हमें सीख मिलती है कि मिल-जुलकर और दूसरों की मदद करके मुश्किल काम भी आसान हो जाते हैं।'
+ ];
+ return beats.map((b,i)=>({title:b[0],desc:b[1],voice:lines[i]}));
+}
+$('make').onclick=()=>{
+ const p=$('prompt').value.trim();if(!p){$('status').style.display='block';$('status').textContent='Pehle prompt likho ya example chuno.';return;}
+ sceneData=makeScenes(p,$('duration').value);
+ storyText=`VIXOMIXO3D — STORY PROJECT\nCategory: ${$('kind').value}\nDuration: ${$('duration').value}\nFormat: ${$('ratio').value}\nVoice: ${$('voice').value}\nVisual style: ${$('style').value}\n\nPROMPT:\n${p}\n\nSCENE-BY-SCENE PLAN:\n`+sceneData.map((s,i)=>`${i+1}. ${s.title}\nVisual: ${s.desc}\nNarration: ${s.voice}`).join('\n\n');
+ $('previewTitle').textContent=p.length>44?p.slice(0,44)+'…':p;
+ $('previewText').textContent='7 scenes ka story plan taiyar hai. Neeche voice preview suno.';
+ $('scenes').innerHTML=sceneData.map((s,i)=>`<div class="scene"><small>SCENE ${i+1}</small><br><b>${s.title}</b><p>${s.desc}</p><p><strong>Voice:</strong> ${s.voice}</p></div>`).join('');
+ ['speak','stop','download'].forEach(id=>$(id).disabled=false);
+ $('status').style.display='block';$('status').textContent='Story aur 7-scene plan ready! Voice preview ke liye Play Hindi voice dabao.';
+};
+$('speak').onclick=()=>{
+ if(!('speechSynthesis' in window)){alert('Is browser mein voice preview supported nahi hai. Chrome update karke try karo.');return;}
+ speechSynthesis.cancel();const text=sceneData.map(s=>s.voice).join(' ');
+ const u=new SpeechSynthesisUtterance(text);u.lang=$('voice').value==='English'?'en-IN':'hi-IN';u.rate=.92;
+ const voices=speechSynthesis.getVoices();const match=voices.find(v=>v.lang.toLowerCase().startsWith(u.lang.toLowerCase()));if(match)u.voice=match;
+ speechSynthesis.speak(u);
+};
+$('stop').onclick=()=>{if('speechSynthesis'in window)speechSynthesis.cancel()};
+$('download').onclick=()=>{const blob=new Blob([storyText],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='vixomixo3d-story-project.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('clear').onclick=()=>{$('prompt').value='';$('scenes').innerHTML='';$('status').style.display='none';$('previewTitle').textContent='Your cartoon world';$('previewText').textContent='Prompt likhkar Generate story & scenes dabao.';['speak','stop','download'].forEach(id=>$(id).disabled=true);if('speechSynthesis'in window)speechSynthesis.cancel()};
+</script></body></html>
